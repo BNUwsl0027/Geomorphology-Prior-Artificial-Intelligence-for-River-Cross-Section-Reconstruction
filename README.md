@@ -1,8 +1,10 @@
 # Geomorphology-Prior-Artificial-Intelligence-for-River-Cross-Section-Reconstruction
+<img width="4977" height="2798" alt="方法示意图_EN" src="https://github.com/user-attachments/assets/3de1fce7-3217-41c8-98e2-106d67562c17" />
 
 ## Intelligent River Cross-Section Extraction, Reconstruction, and Discharge Estimation (GPAI-RCS)
 
 This repository provides an intelligent workflow for river cross-section processing and its application results. The workflow combines surveyed or digitized cross-section profiles, remotely sensed geomorphic parameters, digital elevation model (DEM) and water information extracted with Google Earth Engine (GEE), and deep-learning-based retrieval of similar reference sections. It supports cross-section classification, reconstruction, and subsequent discharge estimation.
+
 
 The repository is intended to include cross-section and discharge-estimation results for three application groups: **Chinese stations**, **GRDC international stations**, and **stations in conflict-affected and low-income regions**. Before making the repository public, verify the license and sharing conditions for every source dataset as described in [Data Use and Sharing Restrictions](#data-use-and-sharing-restrictions).
 
